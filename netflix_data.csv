@@ -1,0 +1,11 @@
+Show_Id,Category,Title,Director,Cast,Country,Release_Date,Rating,Duration,Type,Description
+s1,Movie,Sample Movie 1,Director A,Actor A,United States,2020,TV-MA,90 min,Drama,Plot 1
+s2,TV Show,Sample Show 1,,Actor B,India,2019,TV-14,1 Season,Comedy,Plot 2
+s3,Movie,Sample Movie 2,Director B,Actor C,United Kingdom,2018,PG,120 min,Action,Plot 3
+s4,Movie,Sample Movie 3,,Actor D,Unknown,2021,TV-MA,85 min,Horror,Plot 4
+s5,TV Show,Sample Show 2,Director C,Actor E,Japan,2017,TV-PG,2 Seasons,Anime,Plot 5
+s6,Movie,Sample Movie 4,Director D,,United States,2016,R,95 min,Thriller,Plot 6
+s7,TV Show,Sample Show 3,,Actor F,India,2020,TV-MA,3 Seasons,Drama,Plot 7
+s8,Movie,Sample Movie 5,Director E,Actor G,United Kingdom,2019,PG-13,110 min,Romance,Plot 8
+s9,Movie,Sample Movie 6,,Actor H,Unknown,2018,TV-14,100 min,Comedy,Plot 9
+s10,TV Show,Sample Show 4,Director F,Actor I,Japan,2021,TV-MA,1 Season,Documentary,Plot 10
